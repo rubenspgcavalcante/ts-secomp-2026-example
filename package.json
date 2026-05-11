@@ -7,10 +7,11 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "execute": "tsc & node ./dist/index.js",
+    "execute": "ts-node ./src/index.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {
+    "ts-node": "^10.9.2",
     "typescript": "^6.0.3"
   }
 }
