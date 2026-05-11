@@ -1,12 +1,4 @@
-type GreetMessage = {
-  from: string;
-  to: string;
-  date: Date;
-};
-
-const getGreeting = ({ to, from, date }: GreetMessage): string => {
-  return `[Sent on: ${date.toISOString()}] Hello ${to}, I'm ${from}!`;
-};
+import { getGreeting } from "./getGreeting";
 
 const main = () => {
   const greetings = getGreeting({
